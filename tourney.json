@@ -1,0 +1,246 @@
+{
+ "name": "ATierTournament",
+ "players": [
+  "GDogg_",
+  "Infernotheman",
+  "proudgoat",
+  "swiftayn",
+  "Icantgethuz",
+  "Quackkurone",
+  "_nightm3re",
+  "Itzzayder"
+ ],
+ "rounds": [
+  {
+   "name": "Round 1",
+   "matches": [
+    {
+     "n": 1,
+     "a": "GDogg_",
+     "b": "Infernotheman",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 2,
+     "a": "proudgoat",
+     "b": "swiftayn",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 3,
+     "a": "Icantgethuz",
+     "b": "Quackkurone",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 4,
+     "a": "_nightm3re",
+     "b": "Itzzayder",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 2",
+   "matches": [
+    {
+     "n": 5,
+     "a": "GDogg_",
+     "b": "swiftayn",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 6,
+     "a": "Infernotheman",
+     "b": "Quackkurone",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 7,
+     "a": "proudgoat",
+     "b": "Itzzayder",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 8,
+     "a": "Icantgethuz",
+     "b": "_nightm3re",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 3",
+   "matches": [
+    {
+     "n": 9,
+     "a": "GDogg_",
+     "b": "Quackkurone",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 10,
+     "a": "swiftayn",
+     "b": "Itzzayder",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 11,
+     "a": "Infernotheman",
+     "b": "_nightm3re",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 12,
+     "a": "proudgoat",
+     "b": "Icantgethuz",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 4",
+   "matches": [
+    {
+     "n": 13,
+     "a": "GDogg_",
+     "b": "Itzzayder",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 14,
+     "a": "Quackkurone",
+     "b": "_nightm3re",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 15,
+     "a": "swiftayn",
+     "b": "Icantgethuz",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 16,
+     "a": "Infernotheman",
+     "b": "proudgoat",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 5",
+   "matches": [
+    {
+     "n": 17,
+     "a": "GDogg_",
+     "b": "_nightm3re",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 18,
+     "a": "Itzzayder",
+     "b": "Icantgethuz",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 19,
+     "a": "Quackkurone",
+     "b": "proudgoat",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 20,
+     "a": "swiftayn",
+     "b": "Infernotheman",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 6",
+   "matches": [
+    {
+     "n": 21,
+     "a": "GDogg_",
+     "b": "Icantgethuz",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 22,
+     "a": "_nightm3re",
+     "b": "proudgoat",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 23,
+     "a": "Itzzayder",
+     "b": "Infernotheman",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 24,
+     "a": "Quackkurone",
+     "b": "swiftayn",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "Round 7",
+   "matches": [
+    {
+     "n": 25,
+     "a": "GDogg_",
+     "b": "proudgoat",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 26,
+     "a": "Icantgethuz",
+     "b": "Infernotheman",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 27,
+     "a": "_nightm3re",
+     "b": "swiftayn",
+     "w": null,
+     "pts": 0
+    },
+    {
+     "n": 28,
+     "a": "Itzzayder",
+     "b": "Quackkurone",
+     "w": null,
+     "pts": 0
+    }
+   ]
+  }
+ ]
+}
