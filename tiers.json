@@ -1,10 +1,224 @@
-{"tiers":[
-{"name":"S+","color":"#a0ff8a","items":[{"n":"Topple","c":"#98e48f"},{"n":"Kobe","c":"#b0d8fa"},{"n":"Gree","c":"#b0d8fa"},{"n":"Opto","c":"#f2a95f"}]},
-{"name":"S","color":"#f08a86","items":[{"n":"Kyle","c":"#ee837a"},{"n":"EnderCrisp","c":"#8d96a0"}]},
-{"name":"A","color":"#f2c08a","items":[{"n":"Icantgethuz","c":"#cba8f7"},{"n":"ItzZayder","c":"#ee837a"},{"n":"Inferno","c":"#cba8f7"},{"n":"Nightmare","c":"#8bbcf9"},{"n":"GDogg","c":"#8bbcf9"},{"n":"Proud","c":"#8d96a0"},{"n":"Gloop","c":"#cba8f7"},{"n":"Aayan","c":"#b0d8fa"},{"n":"Quackkurone","c":"#8bbcf9"},{"n":"SkylightMC","c":"#8d96a0"},{"n":"Huazyll","c":"#f2a95f"}]},
-{"name":"B","color":"#f7dc8a","items":[{"n":"Ahmed","c":"#8d96a0"},{"n":"Joyce","c":"#ee837a"},{"n":"James","c":"#8bbcf9"},{"n":"Mohid","c":"#b0d8fa"},{"n":"Yassin","c":"#ee837a"}]},
-{"name":"C","color":"#fdfd8e","items":[{"n":"Hollow","c":"#98e48f"},{"n":"Ghayth","c":"#b0d8fa"},{"n":"Cameron","c":"#8bbcf9"}]},
-{"name":"D","color":"#cffd8e","items":[{"n":"Hamza","c":"#8d96a0"},{"n":"Abdullah","c":"#cba8f7"},{"n":"Taraaksh","c":"#8d96a0"},{"n":"Jad","c":"#cba8f7"}]},
-{"name":"F","color":"#9ffffc","items":[{"n":"Ayaan","c":"#8bbcf9"},{"n":"Clay","c":"#b0d8fa"},{"n":"Plum","c":"#ee837a"},{"n":"Sean","c":"#98e48f"},{"n":"Christain","c":"#cba8f7"},{"n":"Ashell","c":"#5b9cf4"},{"n":"Adam","c":"#f2a95f"}]},
-{"name":"Unranked","color":"#86b9ff","items":[{"n":"Corkraptor","c":"#cba8f7"},{"n":"Aaryan","c":"#b0d8fa"},{"n":"Divinity","c":"#ee837a"},{"n":"Ismail","c":"#98e48f"},{"n":"Psychic","c":"#5b9cf4"},{"n":"S1trx","c":"#f2a95f"},{"n":"Lymiq","c":"#cba8f7"}]}
-]}
+{
+ "tiers": [
+  {
+   "name": "S+",
+   "color": "#a0ff8a",
+   "items": [
+    {
+     "n": "Topple",
+     "c": "#98e48f"
+    },
+    {
+     "n": "Kobe",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Gree",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Opto",
+     "c": "#f2a95f"
+    }
+   ]
+  },
+  {
+   "name": "S",
+   "color": "#f08a86",
+   "items": [
+    {
+     "n": "Kyle",
+     "c": "#ee837a"
+    },
+    {
+     "n": "EnderCrisp",
+     "c": "#8d96a0"
+    }
+   ]
+  },
+  {
+   "name": "A",
+   "color": "#f2c08a",
+   "items": [
+    {
+     "n": "Icantgethuz",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "ItzZayder",
+     "c": "#ee837a"
+    },
+    {
+     "n": "Inferno",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Nightmare",
+     "c": "#8bbcf9"
+    },
+    {
+     "n": "GDogg",
+     "c": "#8bbcf9"
+    },
+    {
+     "n": "Proud",
+     "c": "#8d96a0"
+    },
+    {
+     "n": "Gloop",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Aayan",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Quackkurone",
+     "c": "#8bbcf9"
+    },
+    {
+     "n": "SkylightMC",
+     "c": "#8d96a0"
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "color": "#f7dc8a",
+   "items": [
+    {
+     "n": "Ahmed",
+     "c": "#8d96a0"
+    },
+    {
+     "n": "Joyce",
+     "c": "#ee837a"
+    },
+    {
+     "n": "James",
+     "c": "#8bbcf9"
+    },
+    {
+     "n": "Mohid",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Yassin",
+     "c": "#ee837a"
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "color": "#fdfd8e",
+   "items": [
+    {
+     "n": "Hollow",
+     "c": "#98e48f"
+    },
+    {
+     "n": "Ghayth",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Cameron",
+     "c": "#8bbcf9"
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "color": "#cffd8e",
+   "items": [
+    {
+     "n": "Hamza",
+     "c": "#8d96a0"
+    },
+    {
+     "n": "Abdullah",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Taraaksh",
+     "c": "#8d96a0"
+    },
+    {
+     "n": "Jad",
+     "c": "#cba8f7"
+    }
+   ]
+  },
+  {
+   "name": "F",
+   "color": "#9ffffc",
+   "items": [
+    {
+     "n": "Ayaan",
+     "c": "#8bbcf9"
+    },
+    {
+     "n": "Clay",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Plum",
+     "c": "#ee837a"
+    },
+    {
+     "n": "Sean",
+     "c": "#98e48f"
+    },
+    {
+     "n": "Christain",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Ashell",
+     "c": "#5b9cf4"
+    },
+    {
+     "n": "Adam",
+     "c": "#f2a95f"
+    }
+   ]
+  },
+  {
+   "name": "Unranked",
+   "color": "#86b9ff",
+   "items": [
+    {
+     "n": "Corkraptor",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Aaryan",
+     "c": "#b0d8fa"
+    },
+    {
+     "n": "Divinity",
+     "c": "#ee837a"
+    },
+    {
+     "n": "Ismail",
+     "c": "#98e48f"
+    },
+    {
+     "n": "Psychic",
+     "c": "#5b9cf4"
+    },
+    {
+     "n": "S1trx",
+     "c": "#f2a95f"
+    },
+    {
+     "n": "Lymiq",
+     "c": "#cba8f7"
+    },
+    {
+     "n": "Huazyll",
+     "c": "#f2a95f"
+    }
+   ]
+  }
+ ]
+}
