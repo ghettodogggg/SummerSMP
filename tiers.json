@@ -145,10 +145,6 @@
     {
      "n": "Taraaksh",
      "c": "#8d96a0"
-    },
-    {
-     "n": "Jad",
-     "c": "#cba8f7"
     }
    ]
   },
@@ -156,6 +152,10 @@
    "name": "F",
    "color": "#9ffffc",
    "items": [
+    {
+     "n": "Jad",
+     "c": "#cba8f7"
+    },
     {
      "n": "Ayaan",
      "c": "#8bbcf9"
